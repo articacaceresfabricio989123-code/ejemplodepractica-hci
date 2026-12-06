@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReservaDemo | Práctica GitHub Pages</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="encabezado">
+    <div class="contenedor encabezado-contenido">
+      <strong>Reserva<span>Demo</span></strong>
+      <span class="etiqueta">Práctica de HCI</span>
+    </div>
+  </header>
+
+  <main class="contenedor principal">
+    <section class="presentacion" aria-labelledby="titulo">
+      <p class="sobre-titulo">Ejemplo sencillo y funcional</p>
+      <h1 id="titulo">Reserva una asesoría</h1>
+      <p>Esta página es una demostración para practicar HTML, CSS, JavaScript y el despliegue en GitHub Pages.</p>
+    </section>
+
+    <section class="tarjeta" aria-labelledby="titulo-formulario">
+      <h2 id="titulo-formulario">Datos de reserva</h2>
+      <form id="reserva-form">
+        <div class="campos">
+          <div>
+            <label for="nombre">Tu nombre</label>
+            <input id="nombre" name="nombre" type="text" placeholder="Ej. Andrea" required maxlength="50">
+          </div>
+          <div>
+            <label for="curso">Curso</label>
+            <select id="curso" name="curso" required>
+              <option value="">Selecciona un curso</option>
+              <option value="HCI for UX Design">HCI for UX Design</option>
+              <option value="Ingeniería de Requisitos">Ingeniería de Requisitos</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit">Confirmar reserva</button>
+      </form>
+      <div id="resultado" class="resultado" role="status" aria-live="polite" hidden></div>
+    </section>
+
+    <p class="aviso">Demostración local: no se almacenan datos ni se realizan reservas reales.</p>
+  </main>
+
+  <footer>Hecho para practicar cómo subir una página a GitHub Pages.</footer>
+</body>
+</html>
